@@ -8,7 +8,7 @@ import { join } from "node:path";
 // the classic 1:15, 150g milk keeps it green rather than milky, and the
 // spoon layering gives the two-tone glass the judge can picture.
 const ENTRY =
-  "Whisk 4g ceremonial matcha with 60g water at 75°C, fast M strokes for 20 seconds, until glossy with no lumps. Fill a glass with 120g ice, add 150g cold milk and 10g honey, stir once, then pour the matcha slowly over a spoon so it layers on top. Tip: stay under 80°C at 1:15 matcha to water — hotter is bitter, weaker is thin.";
+  "Sift 4g ceremonial matcha, then whisk with 60g water at 75°C, fast M strokes for 20 seconds, until glossy with no lumps. Fill a glass with 120g ice, add 150g cold milk and 10g honey, stir once, then pour the matcha slowly over a spoon so it layers on top. Tip: stay under 80°C at 1:15 matcha to water — hotter is bitter, weaker is thin.";
 
 const MAX_CHARS = 500;
 const MIN_CHARS = 1;
